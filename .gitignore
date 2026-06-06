@@ -1,0 +1,6 @@
+.env 
+*.tfstate 
+*.tfstate.backup 
+.terraform/ 
+ pycache / 
+node_modules/ 

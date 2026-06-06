@@ -1,0 +1,16 @@
+.env
+*.tfstate
+*.tfstate.backup
+.terraform/
+__pycache__/
+node_modules/
+EOF
+[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C<<
+
+
+
+
+
+
+[C[C[C
+
